@@ -1,0 +1,1 @@
+Mani sauc {{ $name }}, man ir {{ $age }} gadi.
