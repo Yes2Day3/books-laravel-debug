@@ -23,7 +23,7 @@ class BookController extends Controller
             'released_at' => $request['released_at'],
         ]);
 
-        return redirect('/books/' . $book->id);
+        return redirect('/books');
     }
 
     public function show($id) {
@@ -33,7 +33,7 @@ class BookController extends Controller
 
     public function edit($id) {
         $book = Book::find($id);
-        return $book;
+        return view('books.edit', ['editBook' => $book]);
     }
 
     public function update(Request $request, $id) {
